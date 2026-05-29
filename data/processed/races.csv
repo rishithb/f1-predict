@@ -1,0 +1,229 @@
+raceId,year,round,circuitId,date,name
+900,2014,1,1,2014-03-16,Australian Grand Prix
+901,2014,2,2,2014-03-30,Malaysian Grand Prix
+902,2014,3,3,2014-04-06,Bahrain Grand Prix
+903,2014,4,17,2014-04-20,Chinese Grand Prix
+904,2014,5,4,2014-05-11,Spanish Grand Prix
+905,2014,6,6,2014-05-25,Monaco Grand Prix
+906,2014,7,7,2014-06-08,Canadian Grand Prix
+907,2014,8,70,2014-06-22,Austrian Grand Prix
+908,2014,9,9,2014-07-06,British Grand Prix
+909,2014,10,10,2014-07-20,German Grand Prix
+910,2014,11,11,2014-07-27,Hungarian Grand Prix
+911,2014,12,13,2014-08-24,Belgian Grand Prix
+912,2014,13,14,2014-09-07,Italian Grand Prix
+913,2014,14,15,2014-09-21,Singapore Grand Prix
+914,2014,15,22,2014-10-05,Japanese Grand Prix
+915,2014,16,71,2014-10-12,Russian Grand Prix
+916,2014,17,69,2014-11-02,United States Grand Prix
+917,2014,18,18,2014-11-09,Brazilian Grand Prix
+918,2014,19,24,2014-11-23,Abu Dhabi Grand Prix
+931,2015,6,6,2015-05-24,Monaco Grand Prix
+932,2015,7,7,2015-06-07,Canadian Grand Prix
+929,2015,4,3,2015-04-19,Bahrain Grand Prix
+930,2015,5,4,2015-05-10,Spanish Grand Prix
+928,2015,3,17,2015-04-12,Chinese Grand Prix
+926,2015,1,1,2015-03-15,Australian Grand Prix
+927,2015,2,2,2015-03-29,Malaysian Grand Prix
+933,2015,8,70,2015-06-21,Austrian Grand Prix
+934,2015,9,9,2015-07-05,British Grand Prix
+936,2015,10,11,2015-07-26,Hungarian Grand Prix
+937,2015,11,13,2015-08-23,Belgian Grand Prix
+938,2015,12,14,2015-09-06,Italian Grand Prix
+939,2015,13,15,2015-09-20,Singapore Grand Prix
+940,2015,14,22,2015-09-27,Japanese Grand Prix
+941,2015,15,71,2015-10-11,Russian Grand Prix
+942,2015,16,69,2015-10-25,United States Grand Prix
+943,2015,17,32,2015-11-01,Mexican Grand Prix
+944,2015,18,18,2015-11-15,Brazilian Grand Prix
+945,2015,19,24,2015-11-29,Abu Dhabi Grand Prix
+948,2016,1,1,2016-03-20,Australian Grand Prix
+949,2016,2,3,2016-04-03,Bahrain Grand Prix
+950,2016,3,17,2016-04-17,Chinese Grand Prix
+951,2016,4,71,2016-05-01,Russian Grand Prix
+952,2016,5,4,2016-05-15,Spanish Grand Prix
+953,2016,6,6,2016-05-29,Monaco Grand Prix
+954,2016,7,7,2016-06-12,Canadian Grand Prix
+955,2016,8,73,2016-06-19,European Grand Prix
+956,2016,9,70,2016-07-03,Austrian Grand Prix
+957,2016,10,9,2016-07-10,British Grand Prix
+958,2016,11,11,2016-07-24,Hungarian Grand Prix
+959,2016,12,10,2016-07-31,German Grand Prix
+960,2016,13,13,2016-08-28,Belgian Grand Prix
+961,2016,14,14,2016-09-04,Italian Grand Prix
+962,2016,15,15,2016-09-18,Singapore Grand Prix
+963,2016,16,2,2016-10-02,Malaysian Grand Prix
+964,2016,17,22,2016-10-09,Japanese Grand Prix
+965,2016,18,69,2016-10-23,United States Grand Prix
+966,2016,19,32,2016-10-30,Mexican Grand Prix
+967,2016,20,18,2016-11-13,Brazilian Grand Prix
+968,2016,21,24,2016-11-27,Abu Dhabi Grand Prix
+969,2017,1,1,2017-03-26,Australian Grand Prix
+970,2017,2,17,2017-04-09,Chinese Grand Prix
+971,2017,3,3,2017-04-16,Bahrain Grand Prix
+972,2017,4,71,2017-04-30,Russian Grand Prix
+973,2017,5,4,2017-05-14,Spanish Grand Prix
+974,2017,6,6,2017-05-28,Monaco Grand Prix
+975,2017,7,7,2017-06-11,Canadian Grand Prix
+976,2017,8,73,2017-06-25,Azerbaijan Grand Prix
+977,2017,9,70,2017-07-09,Austrian Grand Prix
+978,2017,10,9,2017-07-16,British Grand Prix
+979,2017,11,11,2017-07-30,Hungarian Grand Prix
+980,2017,12,13,2017-08-27,Belgian Grand Prix
+981,2017,13,14,2017-09-03,Italian Grand Prix
+982,2017,14,15,2017-09-17,Singapore Grand Prix
+983,2017,15,2,2017-10-01,Malaysian Grand Prix
+984,2017,16,22,2017-10-08,Japanese Grand Prix
+985,2017,17,69,2017-10-22,United States Grand Prix
+986,2017,18,32,2017-10-29,Mexican Grand Prix
+987,2017,19,18,2017-11-12,Brazilian Grand Prix
+988,2017,20,24,2017-11-26,Abu Dhabi Grand Prix
+989,2018,1,1,2018-03-25,Australian Grand Prix
+990,2018,2,3,2018-04-08,Bahrain Grand Prix
+991,2018,3,17,2018-04-15,Chinese Grand Prix
+992,2018,4,73,2018-04-29,Azerbaijan Grand Prix
+993,2018,5,4,2018-05-13,Spanish Grand Prix
+994,2018,6,6,2018-05-27,Monaco Grand Prix
+995,2018,7,7,2018-06-10,Canadian Grand Prix
+996,2018,8,34,2018-06-24,French Grand Prix
+997,2018,9,70,2018-07-01,Austrian Grand Prix
+998,2018,10,9,2018-07-08,British Grand Prix
+999,2018,11,10,2018-07-22,German Grand Prix
+1000,2018,12,11,2018-07-29,Hungarian Grand Prix
+1001,2018,13,13,2018-08-26,Belgian Grand Prix
+1002,2018,14,14,2018-09-02,Italian Grand Prix
+1003,2018,15,15,2018-09-16,Singapore Grand Prix
+1004,2018,16,71,2018-09-30,Russian Grand Prix
+1005,2018,17,22,2018-10-07,Japanese Grand Prix
+1006,2018,18,69,2018-10-21,United States Grand Prix
+1007,2018,19,32,2018-10-28,Mexican Grand Prix
+1008,2018,20,18,2018-11-11,Brazilian Grand Prix
+1009,2018,21,24,2018-11-25,Abu Dhabi Grand Prix
+1010,2019,1,1,2019-03-17,Australian Grand Prix
+1011,2019,2,3,2019-03-31,Bahrain Grand Prix
+1012,2019,3,17,2019-04-14,Chinese Grand Prix
+1013,2019,4,73,2019-04-28,Azerbaijan Grand Prix
+1014,2019,5,4,2019-05-12,Spanish Grand Prix
+1015,2019,6,6,2019-05-26,Monaco Grand Prix
+1016,2019,7,7,2019-06-09,Canadian Grand Prix
+1017,2019,8,34,2019-06-23,French Grand Prix
+1018,2019,9,70,2019-06-30,Austrian Grand Prix
+1019,2019,10,9,2019-07-14,British Grand Prix
+1020,2019,11,10,2019-07-28,German Grand Prix
+1021,2019,12,11,2019-08-04,Hungarian Grand Prix
+1022,2019,13,13,2019-09-01,Belgian Grand Prix
+1023,2019,14,14,2019-09-08,Italian Grand Prix
+1024,2019,15,15,2019-09-22,Singapore Grand Prix
+1025,2019,16,71,2019-09-29,Russian Grand Prix
+1026,2019,17,22,2019-10-13,Japanese Grand Prix
+1027,2019,18,32,2019-10-27,Mexican Grand Prix
+1028,2019,19,69,2019-11-03,United States Grand Prix
+1029,2019,20,18,2019-11-17,Brazilian Grand Prix
+1030,2019,21,24,2019-12-01,Abu Dhabi Grand Prix
+1031,2020,1,70,2020-07-05,Austrian Grand Prix
+1032,2020,2,70,2020-07-12,Styrian Grand Prix
+1033,2020,3,11,2020-07-19,Hungarian Grand Prix
+1034,2020,4,9,2020-08-02,British Grand Prix
+1035,2020,5,9,2020-08-09,70th Anniversary Grand Prix
+1036,2020,6,4,2020-08-16,Spanish Grand Prix
+1037,2020,7,13,2020-08-30,Belgian Grand Prix
+1038,2020,8,14,2020-09-06,Italian Grand Prix
+1039,2020,9,76,2020-09-13,Tuscan Grand Prix
+1040,2020,10,71,2020-09-27,Russian Grand Prix
+1041,2020,11,20,2020-10-11,Eifel Grand Prix
+1042,2020,12,75,2020-10-25,Portuguese Grand Prix
+1043,2020,13,21,2020-11-01,Emilia Romagna Grand Prix
+1044,2020,14,5,2020-11-15,Turkish Grand Prix
+1045,2020,15,3,2020-11-29,Bahrain Grand Prix
+1046,2020,16,3,2020-12-06,Sakhir Grand Prix
+1047,2020,17,24,2020-12-13,Abu Dhabi Grand Prix
+1053,2021,2,21,2021-04-18,Emilia Romagna Grand Prix
+1074,2022,1,3,2022-03-20,Bahrain Grand Prix
+1052,2021,1,3,2021-03-28,Bahrain Grand Prix
+1051,2021,20,78,2021-11-21,Qatar Grand Prix
+1054,2021,3,75,2021-05-02,Portuguese Grand Prix
+1055,2021,4,4,2021-05-09,Spanish Grand Prix
+1056,2021,5,6,2021-05-23,Monaco Grand Prix
+1057,2021,6,73,2021-06-06,Azerbaijan Grand Prix
+1058,2021,8,70,2021-06-27,Styrian Grand Prix
+1059,2021,7,34,2021-06-20,French Grand Prix
+1060,2021,9,70,2021-07-04,Austrian Grand Prix
+1061,2021,10,9,2021-07-18,British Grand Prix
+1062,2021,11,11,2021-08-01,Hungarian Grand Prix
+1063,2021,12,13,2021-08-29,Belgian Grand Prix
+1064,2021,13,39,2021-09-05,Dutch Grand Prix
+1065,2021,14,14,2021-09-12,Italian Grand Prix
+1066,2021,15,71,2021-09-26,Russian Grand Prix
+1067,2021,16,5,2021-10-10,Turkish Grand Prix
+1069,2021,17,69,2021-10-24,United States Grand Prix
+1070,2021,18,32,2021-11-07,Mexico City Grand Prix
+1071,2021,19,18,2021-11-14,São Paulo Grand Prix
+1072,2021,21,77,2021-12-05,Saudi Arabian Grand Prix
+1073,2021,22,24,2021-12-12,Abu Dhabi Grand Prix
+1075,2022,2,77,2022-03-27,Saudi Arabian Grand Prix
+1076,2022,3,1,2022-04-10,Australian Grand Prix
+1077,2022,4,21,2022-04-24,Emilia Romagna Grand Prix
+1078,2022,5,79,2022-05-08,Miami Grand Prix
+1079,2022,6,4,2022-05-22,Spanish Grand Prix
+1080,2022,7,6,2022-05-29,Monaco Grand Prix
+1081,2022,8,73,2022-06-12,Azerbaijan Grand Prix
+1082,2022,9,7,2022-06-19,Canadian Grand Prix
+1083,2022,10,9,2022-07-03,British Grand Prix
+1084,2022,11,70,2022-07-10,Austrian Grand Prix
+1085,2022,12,34,2022-07-24,French Grand Prix
+1086,2022,13,11,2022-07-31,Hungarian Grand Prix
+1087,2022,14,13,2022-08-28,Belgian Grand Prix
+1088,2022,15,39,2022-09-04,Dutch Grand Prix
+1089,2022,16,14,2022-09-11,Italian Grand Prix
+1091,2022,17,15,2022-10-02,Singapore Grand Prix
+1092,2022,18,22,2022-10-09,Japanese Grand Prix
+1093,2022,19,69,2022-10-23,United States Grand Prix
+1094,2022,20,32,2022-10-30,Mexico City Grand Prix
+1095,2022,21,18,2022-11-13,São Paulo Grand Prix
+1096,2022,22,24,2022-11-20,Abu Dhabi Grand Prix
+1098,2023,1,3,2023-03-05,Bahrain Grand Prix
+1099,2023,2,77,2023-03-19,Saudi Arabian Grand Prix
+1100,2023,3,1,2023-04-02,Australian Grand Prix
+1101,2023,4,73,2023-04-30,Azerbaijan Grand Prix
+1102,2023,5,79,2023-05-07,Miami Grand Prix
+1104,2023,6,6,2023-05-28,Monaco Grand Prix
+1105,2023,7,4,2023-06-04,Spanish Grand Prix
+1106,2023,8,7,2023-06-18,Canadian Grand Prix
+1107,2023,9,70,2023-07-02,Austrian Grand Prix
+1108,2023,10,9,2023-07-09,British Grand Prix
+1109,2023,11,11,2023-07-23,Hungarian Grand Prix
+1110,2023,12,13,2023-07-30,Belgian Grand Prix
+1111,2023,13,39,2023-08-27,Dutch Grand Prix
+1112,2023,14,14,2023-09-03,Italian Grand Prix
+1113,2023,15,15,2023-09-17,Singapore Grand Prix
+1114,2023,16,22,2023-09-24,Japanese Grand Prix
+1115,2023,17,78,2023-10-08,Qatar Grand Prix
+1116,2023,18,69,2023-10-22,United States Grand Prix
+1117,2023,19,32,2023-10-29,Mexico City Grand Prix
+1118,2023,20,18,2023-11-05,São Paulo Grand Prix
+1119,2023,21,80,2023-11-19,Las Vegas Grand Prix
+1120,2023,22,24,2023-11-26,Abu Dhabi Grand Prix
+1121,2024,1,3,2024-03-02,Bahrain Grand Prix
+1122,2024,2,77,2024-03-09,Saudi Arabian Grand Prix
+1123,2024,3,1,2024-03-24,Australian Grand Prix
+1124,2024,4,22,2024-04-07,Japanese Grand Prix
+1125,2024,5,17,2024-04-21,Chinese Grand Prix
+1126,2024,6,79,2024-05-05,Miami Grand Prix
+1127,2024,7,21,2024-05-19,Emilia Romagna Grand Prix
+1128,2024,8,6,2024-05-26,Monaco Grand Prix
+1129,2024,9,7,2024-06-09,Canadian Grand Prix
+1130,2024,10,4,2024-06-23,Spanish Grand Prix
+1131,2024,11,70,2024-06-30,Austrian Grand Prix
+1132,2024,12,9,2024-07-07,British Grand Prix
+1133,2024,13,11,2024-07-21,Hungarian Grand Prix
+1134,2024,14,13,2024-07-28,Belgian Grand Prix
+1135,2024,15,39,2024-08-25,Dutch Grand Prix
+1136,2024,16,14,2024-09-01,Italian Grand Prix
+1137,2024,17,73,2024-09-15,Azerbaijan Grand Prix
+1138,2024,18,15,2024-09-22,Singapore Grand Prix
+1139,2024,19,69,2024-10-20,United States Grand Prix
+1140,2024,20,32,2024-10-27,Mexico City Grand Prix
+1141,2024,21,18,2024-11-03,São Paulo Grand Prix
+1142,2024,22,80,2024-11-23,Las Vegas Grand Prix
+1143,2024,23,78,2024-12-01,Qatar Grand Prix
+1144,2024,24,24,2024-12-08,Abu Dhabi Grand Prix
