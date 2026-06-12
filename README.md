@@ -30,6 +30,25 @@ Seven engineered features are used after permutation importance analysis:
 
 ---
 
+### Results
+
+Rolling prediction results on the 2024 season (24 races), using the final tuned models with the seven features above. The majority-class baseline (always predicting "Points finish") would score ~35.1% accuracy.
+
+| Model | Accuracy | Precision (macro) | Recall (macro) | F1 (macro) | AUC (OvR) |
+|-------|---------:|-------------------:|----------------:|------------:|-----------:|
+| SVM | 51.6% | 0.500 | 0.556 | 0.509 | 0.823 |
+| Logistic Regression | 54.5% | 0.552 | 0.507 | 0.507 | 0.822 |
+| Random Forest | 58.0% | 0.609 | 0.563 | 0.568 | 0.847 |
+| XGBoost | 60.3% | 0.668 | 0.562 | 0.589 | 0.852 |
+| **MLP** | **60.8%** | 0.639 | 0.565 | 0.585 | 0.851 |
+| Stacking Ensemble | 57.0% | 0.583 | 0.571 | 0.564 | **0.859** |
+
+The MLP achieves the highest accuracy (60.8%, +25.7 points over baseline), while the Stacking Ensemble achieves the best AUC (0.859), reflecting better-calibrated class probabilities across all five outcome classes.
+
+Full per-round accuracy is saved to `results/round_accuracy.csv` and the comparison table to `results/model_comparison.csv` after running `model_runs.ipynb`.
+
+---
+
 ### Setup
 
 ```bash

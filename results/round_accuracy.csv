@@ -1,0 +1,25 @@
+race_name,SVM,Logistic,RF,XGBoost,MLP,Stacking
+Bahrain Grand Prix,0.85,0.6,0.85,0.75,0.75,0.8
+Saudi Arabian Grand Prix,0.65,0.7,0.65,0.75,0.9,0.75
+Australian Grand Prix,0.5263157894736842,0.631578947368421,0.5263157894736842,0.5789473684210527,0.631578947368421,0.47368421052631576
+Japanese Grand Prix,0.75,0.85,0.75,0.75,0.8,0.75
+Chinese Grand Prix,0.6,0.8,0.55,0.65,0.65,0.6
+Miami Grand Prix,0.55,0.45,0.4,0.45,0.55,0.45
+Emilia Romagna Grand Prix,0.65,0.65,0.7,0.75,0.75,0.65
+Monaco Grand Prix,0.55,0.5,0.6,0.65,0.7,0.6
+Canadian Grand Prix,0.5,0.6,0.5,0.5,0.45,0.5
+Spanish Grand Prix,0.6,0.55,0.5,0.65,0.6,0.6
+Austrian Grand Prix,0.45,0.45,0.6,0.5,0.55,0.5
+British Grand Prix,0.6,0.65,0.7,0.55,0.65,0.6
+Hungarian Grand Prix,0.6,0.5,0.7,0.65,0.55,0.65
+Belgian Grand Prix,0.5,0.45,0.5,0.45,0.45,0.45
+Dutch Grand Prix,0.45,0.5,0.6,0.7,0.65,0.65
+Italian Grand Prix,0.5,0.55,0.65,0.7,0.7,0.65
+Azerbaijan Grand Prix,0.3,0.45,0.5,0.5,0.55,0.4
+Singapore Grand Prix,0.4,0.5,0.65,0.6,0.55,0.65
+United States Grand Prix,0.45,0.35,0.5,0.45,0.5,0.5
+Mexico City Grand Prix,0.3,0.5,0.65,0.7,0.6,0.65
+São Paulo Grand Prix,0.3,0.4,0.3,0.4,0.35,0.35
+Las Vegas Grand Prix,0.5,0.5,0.55,0.6,0.45,0.55
+Qatar Grand Prix,0.4,0.5,0.45,0.5,0.65,0.35
+Abu Dhabi Grand Prix,0.4,0.45,0.55,0.7,0.6,0.55
